@@ -1,70 +1,151 @@
-# Getting Started with Create React App
+# Modzuka Inc Attorneys Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Overview
 
-## Available Scripts
+The Modzuka Inc Attorneys website is a modern, responsive web platform developed for **Mr. K.S. Modzuka and his law firm, Modzuka Inc Attorneys**. The site is designed to establish a strong digital presence, communicate legal services clearly, and provide potential clients with an easy way to engage with the firm.
 
-In the project directory, you can run:
+The application prioritises performance, accessibility, and a professional user experience aligned with the standards expected within the legal industry.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Purpose
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+This project aims to:
 
-### `npm test`
+* Present Modzuka Inc Attorneys as a credible and professional legal practice
+* Clearly communicate areas of legal expertise and services offered
+* Enable potential clients to submit enquiries and schedule consultations
+* Provide an informative and user-friendly digital experience
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Core Functionality
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* Fully responsive design across mobile, tablet, and desktop devices
+* Structured service pages outlining legal practice areas
+* Contact and enquiry form integration
+* FAQ section addressing common legal queries
+* Clear navigation and content hierarchy
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### User Experience
 
-### `npm run eject`
+* Clean, professional UI aligned with legal industry standards
+* Fast-loading pages and optimised assets
+* Smooth navigation and intuitive layout
+* Accessible typography and consistent design system
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Frontend
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* React.js
+* HTML5
+* CSS3
 
-## Learn More
+### Tooling & Libraries
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+* JavaScript (ES6+)
+* Component-based architecture
+* External form handling integrations (e.g., FormSubmit or similar)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```id="h7nq1a"
+src/
+│
+├── components/     # Reusable UI components (Navbar, Footer, etc.)
+├── pages/          # Page-level views (Home, Services, Contact)
+├── styles/         # Global and component-level styling
+├── assets/         # Images and static resources
+│
+├── App.js          # Root application component
+├── index.js        # Application entry point
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Installation & Setup
 
-### Making a Progressive Web App
+### 1. Clone the repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash id="e3dr1m"
+git clone https://github.com/deworxagency/Modzuka-Inc-Codebase.git
+cd Modzuka-Inc-Codebase
+```
 
-### Advanced Configuration
+### 2. Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash id="z4v7wp"
+npm install
+```
 
-### Deployment
+### 3. Run development server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash id="1rxo4s"
+npm start
+```
 
-### `npm run build` fails to minify
+The application will be available at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```id="7t9c5k"
+http://localhost:3000
+```
+
+---
+
+## Deployment
+
+This application can be deployed using modern static hosting platforms, including:
+
+* Netlify
+* Vercel
+* Azure Static Web Apps
+
+Ensure that build commands and environment configurations are correctly set during deployment.
+
+---
+
+## Version Control
+
+Source code is managed via Git and hosted on GitHub:
+https://github.com/deworxagency/Modzuka-Inc-Codebase
+
+---
+
+## Future Enhancements
+
+* Online consultation booking system
+* Secure client portal integration
+* SEO optimisation and analytics tracking
+* Content Management System (CMS) integration
+* Performance and accessibility enhancements
+
+---
+
+## Ownership
+
+This project was developed for:
+**Mr. K.S. Modzuka – Modzuka Inc Attorneys**
+
+---
+
+## License
+
+This project is proprietary and intended solely for use by Modzuka Inc Attorneys.
+Unauthorised use, distribution, or reproduction is strictly prohibited.
+
+---
+
+## Author
+
+Developed by **Deworx Agency**
+https://www.deworx.co.za
+
+---
+
