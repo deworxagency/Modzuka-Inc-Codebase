@@ -1,0 +1,411 @@
+.services{
+padding:120px 10%;
+background:#ffffff;
+}
+
+
+/* HERO */
+.services-hero{
+height:65vh;
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+
+.services-hero-overlay{
+background:rgba(0,0,0,0.6);
+padding:60px;
+max-width:700px;
+color:#fff;
+}
+
+.services-hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.services-hero p{
+line-height:1.7;
+color:#ddd;
+}
+
+.services-hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+
+
+/* HEADER */
+
+.services-header{
+max-width:800px;
+margin-bottom:60px;
+}
+
+.services-header h2{
+font-size:36px;
+margin-bottom:20px;
+color:#111;
+}
+
+.services-intro{
+color:#555;
+line-height:1.7;
+}
+
+
+
+/* SERVICES GRID */
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:35px;
+}
+
+.service-card{
+background:#f7f7f7;
+padding:35px;
+border:1px solid #e5e5e5;
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+.service-card:hover{
+border-color:#c8a96a;
+transform:translateY(-6px);
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.service-card h3{
+color:#c8a96a;
+margin-bottom:10px;
+}
+
+.service-card p{
+color:#555;
+line-height:1.6;
+}
+
+
+
+/* EXPANDED CONTENT */
+
+.service-expanded{
+margin-top:20px;
+padding-top:20px;
+border-top:1px solid #ddd;
+}
+
+.service-consult-btn{
+margin-top:15px;
+background:#c8a96a;
+border:none;
+padding:12px 30px;
+cursor:pointer;
+font-weight:600;
+}
+
+
+
+/* APPROACH SECTION */
+
+.services-approach{
+margin-top:110px;
+padding:100px 10%;   /* keeps content aligned */
+background:#f3f3f3;
+width:100%;
+}
+
+.services-approach h2{
+font-size:36px;
+margin-bottom:40px;
+color:#111;
+}
+
+.approach-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+}
+
+.approach-card{
+border:1px solid #e5e5e5;
+padding:35px;
+background:#ffffff;
+transition:all 0.3s ease;
+}
+
+.approach-card:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.approach-card h3{
+color:#c8a96a;
+margin-bottom:10px;
+}
+
+.approach-card p{
+color:#555;
+line-height:1.6;
+}
+
+
+
+/* CLIENTS SECTION */
+
+.services-clients{
+margin-top:110px;
+}
+
+.services-clients h2{
+font-size:36px;
+margin-bottom:40px;
+color:#111;
+}
+
+.clients-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+}
+
+.clients-grid h3{
+color:#c8a96a;
+margin-bottom:10px;
+}
+
+.clients-grid p{
+color:#555;
+line-height:1.6;
+}
+
+
+
+/* CTA */
+
+.services-cta{
+margin-top:120px;
+text-align:center;
+padding:90px;
+background:#1a1a1a;
+color:#fff;
+}
+
+.services-cta h2{
+font-size:36px;
+margin-bottom:20px;
+}
+
+.services-cta p{
+max-width:600px;
+margin:auto;
+line-height:1.7;
+color:#ddd;
+}
+
+.services-btn{
+margin-top:25px;
+background:#c8a96a;
+border:none;
+padding:15px 40px;
+font-size:16px;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+}
+
+.services-btn:hover{
+background:#b89655;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width:1024px){
+
+.services{
+padding:100px 7%;
+}
+
+/* HERO */
+
+.services-hero{
+height:55vh;
+}
+
+.services-hero-overlay{
+padding:40px;
+max-width:600px;
+}
+
+.services-hero h1{
+font-size:40px;
+}
+
+.services-hero p{
+font-size:15px;
+}
+
+
+/* SERVICES GRID */
+
+.services-grid{
+grid-template-columns:1fr;
+gap:30px;
+}
+
+
+/* APPROACH */
+
+.approach-grid{
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+
+/* CLIENTS */
+
+.clients-grid{
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+
+/* CTA */
+
+.services-cta{
+padding:70px 40px;
+}
+
+.services-cta h2{
+font-size:30px;
+}
+
+}
+
+@media (max-width:768px){
+
+.services{
+padding:80px 6%;
+}
+
+
+/* HERO */
+
+.services-hero{
+height:50vh;
+text-align:center;
+}
+
+.services-hero-overlay{
+padding:35px 25px;
+}
+
+.services-hero h1{
+font-size:32px;
+}
+
+.services-hero p{
+font-size:14px;
+line-height:1.6;
+}
+
+
+/* HEADER */
+
+.services-header h2{
+font-size:28px;
+}
+
+
+/* SERVICES GRID */
+
+.services-grid{
+grid-template-columns:1fr;
+gap:25px;
+}
+
+.service-card{
+padding:28px;
+}
+
+
+/* APPROACH */
+
+.services-approach{
+padding:80px 6%;
+}
+
+.approach-grid{
+grid-template-columns:1fr;
+}
+
+.approach-card{
+padding:28px;
+}
+
+
+/* CLIENTS */
+
+.clients-grid{
+grid-template-columns:1fr;
+gap:25px;
+}
+
+
+/* CTA */
+
+.services-cta{
+padding:60px 25px;
+}
+
+.services-cta h2{
+font-size:28px;
+}
+
+.services-btn{
+padding:13px 30px;
+font-size:15px;
+}
+
+}
+
+@media (max-width:480px){
+
+.services-hero{
+height:45vh;
+}
+
+.services-hero h1{
+font-size:26px;
+}
+
+.services-hero p{
+font-size:13px;
+}
+
+.services-header h2{
+font-size:24px;
+}
+
+.services-cta{
+padding:50px 20px;
+}
+
+.services-cta h2{
+font-size:24px;
+}
+
+.services-btn{
+width:100%;
+}
+
+}

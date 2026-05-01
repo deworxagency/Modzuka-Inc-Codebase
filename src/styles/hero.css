@@ -1,0 +1,112 @@
+.hero{
+height:90vh;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+}
+
+.hero-overlay{
+background:rgba(0,0,0,0.55);
+padding:80px;
+max-width:700px;
+}
+
+.hero-sub{
+letter-spacing:4px;
+font-size:13px;
+margin-bottom:20px;
+color:#c8a96a;
+}
+
+.hero h1{
+font-size:64px;
+font-weight:500;
+line-height:1.2;
+margin-bottom:25px;   /* spacing below heading */
+}
+
+.hero-description{
+margin-top:10px;      /* spacing above paragraph */
+line-height:1.7;      /* better readability */
+font-size:18px;
+color:#f2f2f2;
+max-width:520px;      /* keeps text from stretching too wide */
+}
+
+@media (max-width:1024px){
+
+.hero{
+height:75vh;
+}
+
+.hero-overlay{
+padding:60px;
+max-width:600px;
+}
+
+.hero h1{
+font-size:52px;
+}
+
+.hero-description{
+font-size:16px;
+max-width:480px;
+}
+
+}
+
+@media (max-width:768px){
+
+.hero{
+height:70vh;
+padding:0 6%;
+}
+
+.hero-overlay{
+padding:45px 30px;
+max-width:100%;
+}
+
+.hero-sub{
+font-size:12px;
+letter-spacing:3px;
+}
+
+.hero h1{
+font-size:38px;
+line-height:1.25;
+}
+
+.hero-description{
+font-size:15px;
+max-width:100%;
+}
+
+}
+
+@media (max-width:480px){
+
+.hero{
+height:65vh;
+}
+
+.hero-overlay{
+padding:35px 25px;
+}
+
+.hero h1{
+font-size:30px;
+}
+
+.hero-description{
+font-size:14px;
+line-height:1.6;
+}
+
+.hero-sub{
+font-size:11px;
+letter-spacing:2px;
+}
+
+}

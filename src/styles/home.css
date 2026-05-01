@@ -1,0 +1,375 @@
+.about-section{
+padding:100px 10%;
+background:#ffffff;
+color:#111;
+}
+
+.about-section h2{
+font-size:40px;
+margin-bottom:20px;
+color:#111;
+}
+
+.about-section p{
+margin-bottom:15px;
+color:#444;
+line-height:1.7;
+max-width:800px;   /* keeps text readable but aligned left */
+}
+
+.stats-section{
+padding:90px 10%;
+background:#f2f2f2;   /* light professional grey */
+color:#111;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+text-align:center;
+}
+
+.stat-card{
+background:#ffffff;   /* cards now white */
+padding:45px;
+border:1px solid #e5e5e5;
+transition:all 0.35s ease;
+}
+
+.stat-card h3{
+font-size:48px;
+color:#c8a96a;
+margin-bottom:10px;
+}
+
+.stat-card p{
+color:#555;
+}
+
+.practice-section{
+padding:100px 10%;
+background:#f6f6f6;
+color:#111;
+}
+
+.practice-section h2{
+font-size:40px;
+margin-bottom:50px;
+color:#111;
+}
+
+.practice-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:40px;
+}
+
+.practice-card{
+border:1px solid #e4e4e4;
+padding:40px;
+background:#ffffff;
+transition:all 0.35s ease;
+}
+
+.practice-card h3{
+color:#c8a96a;
+margin-bottom:10px;
+}
+
+.practice-card p{
+color:#555;
+line-height:1.6;
+}
+
+
+
+.why-section{
+padding:110px 10%;
+background:#ffffff;
+color:#111;
+}
+
+.why-section h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+margin-top:40px;
+}
+
+.why-grid h3{
+color:#c8a96a;
+margin-bottom:10px;
+}
+
+.why-grid p{
+color:#555;
+line-height:1.6;
+}
+
+
+
+.process-section{
+padding:110px 10%;
+text-align:center;
+background:#2b2b2b;   /* dark grey instead of black */
+color:#fff;
+}
+
+.process-section h2{
+font-size:40px;
+}
+
+.process-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+margin-top:50px;
+}
+
+.process-card{
+border:1px solid #3f3f3f;
+padding:45px;
+background:#3a3a3a;   /* slightly lighter than section */
+transition:all 0.35s ease;
+}
+
+.process-card h3{
+color:#c8a96a;
+margin-bottom:10px;
+}
+
+.process-card p{
+color:#bbb;
+}
+
+
+
+.cta-section{
+padding:130px 10%;
+text-align:center;
+background:#ffffff;
+color:#111;
+}
+
+.cta-section h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.cta-section p{
+max-width:600px;
+margin:auto;
+color:#555;
+margin-bottom:35px;
+line-height:1.6;
+}
+
+.cta-btn{
+background:#c8a96a;
+border:none;
+padding:16px 45px;
+font-size:16px;
+cursor:pointer;
+font-weight:600;
+
+font-family:inherit;   /* makes font same as rest of site */
+text-decoration:none;
+color:#111;
+
+display:inline-block;
+transition:all 0.3s ease;
+}
+
+.cta-btn:hover{
+background:#b89655;
+}
+
+
+.stat-card:hover,
+.practice-card:hover,
+.process-card:hover{
+transform:translateY(-8px);
+border-color:#c8a96a;
+box-shadow:0 15px 40px rgba(0,0,0,0.25);
+}
+
+@media (max-width:1024px){
+
+.about-section,
+.practice-section,
+.why-section,
+.process-section,
+.cta-section{
+padding:90px 7%;
+}
+
+.stats-section{
+padding:80px 7%;
+}
+
+/* TITLES */
+
+.about-section h2,
+.practice-section h2,
+.why-section h2,
+.process-section h2,
+.cta-section h2{
+font-size:34px;
+}
+
+
+/* STATS */
+
+.stats-grid{
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.stat-card{
+padding:35px;
+}
+
+.stat-card h3{
+font-size:40px;
+}
+
+
+/* PRACTICE */
+
+.practice-grid{
+grid-template-columns:1fr;
+gap:30px;
+}
+
+.practice-card{
+padding:35px;
+}
+
+
+/* WHY SECTION */
+
+.why-grid{
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+
+/* PROCESS */
+
+.process-grid{
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.process-card{
+padding:35px;
+}
+
+}
+
+@media (max-width:768px){
+
+.about-section,
+.practice-section,
+.why-section,
+.process-section,
+.cta-section{
+padding:70px 6%;
+}
+
+.stats-section{
+padding:70px 6%;
+}
+
+/* HEADINGS */
+
+.about-section h2,
+.practice-section h2,
+.why-section h2,
+.process-section h2,
+.cta-section h2{
+font-size:30px;
+}
+
+
+/* TEXT */
+
+.about-section p{
+font-size:14px;
+}
+
+
+/* STATS */
+
+.stats-grid{
+grid-template-columns:1fr;
+gap:25px;
+}
+
+.stat-card{
+padding:30px;
+}
+
+.stat-card h3{
+font-size:36px;
+}
+
+
+/* WHY */
+
+.why-grid{
+grid-template-columns:1fr;
+gap:25px;
+}
+
+
+/* PROCESS */
+
+.process-grid{
+grid-template-columns:1fr;
+gap:25px;
+}
+
+.process-card{
+padding:30px;
+}
+
+
+/* CTA */
+
+.cta-section p{
+font-size:14px;
+}
+
+.cta-btn{
+padding:14px 32px;
+font-size:15px;
+}
+
+}
+
+@media (max-width:480px){
+
+.about-section h2,
+.practice-section h2,
+.why-section h2,
+.process-section h2,
+.cta-section h2{
+font-size:26px;
+}
+
+.stat-card h3{
+font-size:32px;
+}
+
+.cta-btn{
+width:100%;
+}
+
+}
